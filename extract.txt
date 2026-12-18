@@ -1,0 +1,5 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Script instructions to parse chart and submit values via GitHub API
